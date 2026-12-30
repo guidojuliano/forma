@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-server
+dev-dist
+data
+*.local
+.env
+.env.*
+!.env.example
+!.env.production.example
+.DS_Store
