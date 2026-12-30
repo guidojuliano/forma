@@ -205,7 +205,10 @@ select:disabled {
 
 /* Standardized input field */
 .field-input {
+  display: block;
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
   min-height: 44px;
   padding: var(--space-sm) var(--space-md);
   border: 1px solid var(--color-rule);
@@ -216,6 +219,12 @@ select:disabled {
   line-height: 1.4;
   transition: border-color var(--dur-micro) var(--ease-out),
     background-color var(--dur-micro) var(--ease-out);
+}
+
+input[type='date'].field-input {
+  -webkit-appearance: none;
+  appearance: none;
+  text-align: left;
 }
 
 .field-input::placeholder {

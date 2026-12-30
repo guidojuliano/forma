@@ -457,8 +457,8 @@ export function CheckInSheet({
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-2 gap-3">
-                    <div>
+                  <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-3">
+                    <div className="min-w-0">
                       <label
                         htmlFor="ci-date"
                         className="block text-sm font-medium mb-1.5"
@@ -476,7 +476,7 @@ export function CheckInSheet({
                         className="field-input tnum"
                       />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <label
                         htmlFor="ci-bf"
                         className="block text-sm font-medium mb-1.5"
